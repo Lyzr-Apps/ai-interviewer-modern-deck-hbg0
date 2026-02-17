@@ -1,0 +1,35 @@
+{
+  "agent_name": "Question Generator Agent",
+  "agent_id": "69941c8dbf6a1ccb93d2ae15",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "technical_questions": [
+      {
+        "question_number": "number",
+        "question": "string",
+        "follow_up_probes": ["string"],
+        "difficulty": "string"
+      }
+    ],
+    "behavioral_questions": [
+      {
+        "question_number": "number",
+        "question": "string",
+        "follow_up_probes": ["string"],
+        "competency": "string"
+      }
+    ],
+    "domain_specific_questions": [
+      {
+        "question_number": "number",
+        "question": "string",
+        "follow_up_probes": ["string"],
+        "domain_area": "string"
+      }
+    ],
+    "total_questions": "number",
+    "role_summary": "string"
+  }
+}

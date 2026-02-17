@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Interview Agent",
+  "agent_id": "69941c8e64ccde78b22a74ba",
+  "description": "Acts as a live voice interviewer, asking questions verbally and listening to spoken responses. Uses the same hybrid questioning approach with adaptive follow-ups. Creates a natural, conversational interview experience.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

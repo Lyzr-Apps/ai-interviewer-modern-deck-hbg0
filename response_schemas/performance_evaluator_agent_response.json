@@ -1,0 +1,54 @@
+{
+  "agent_name": "Performance Evaluator Agent",
+  "agent_id": "69941caee42942da64fac4f5",
+  "description": "Analyzes the complete interview transcript and evaluates performance across six dimensions: technical accuracy, communication skills, behavioral competencies, domain knowledge, confidence and presentation, and areas for improvement. Produces an overall score (out of 100) with per-dimension breakdowns and actionable improvement tips.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_score": "number",
+    "performance_tier": "string",
+    "dimensions": [
+      {
+        "dimension_name": "string",
+        "score": "number",
+        "observations": [
+          "string"
+        ],
+        "improvement_tips": [
+          "string"
+        ]
+      }
+    ],
+    "key_strengths": [
+      "string"
+    ],
+    "priority_improvements": [
+      "string"
+    ],
+    "overall_feedback": "string"
+  },
+  "example_response": {
+    "overall_score": 0,
+    "performance_tier": "sample string",
+    "dimensions": [
+      {
+        "dimension_name": "sample string",
+        "score": 0,
+        "observations": [
+          "sample string"
+        ],
+        "improvement_tips": [
+          "sample string"
+        ]
+      }
+    ],
+    "key_strengths": [
+      "sample string"
+    ],
+    "priority_improvements": [
+      "sample string"
+    ],
+    "overall_feedback": "sample string"
+  }
+}

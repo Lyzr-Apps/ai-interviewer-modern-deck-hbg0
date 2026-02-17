@@ -1,0 +1,24 @@
+{
+  "agent_name": "Text Interview Agent",
+  "agent_id": "69941cae64ccde78b22a74bc",
+  "description": "Conducts a text-based mock interview using the generated questions. Follows a hybrid approach \u2014 asks core questions sequentially and generates adaptive follow-ups based on the candidate's responses. Maintains conversational context throughout the session.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "current_question_number": "number",
+    "total_questions": "number",
+    "question_category": "string",
+    "is_follow_up": "boolean",
+    "interview_complete": "boolean"
+  },
+  "example_response": {
+    "message": "sample string",
+    "current_question_number": 0,
+    "total_questions": 0,
+    "question_category": "sample string",
+    "is_follow_up": false,
+    "interview_complete": false
+  }
+}

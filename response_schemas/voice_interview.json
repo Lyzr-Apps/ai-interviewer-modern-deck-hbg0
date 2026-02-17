@@ -1,0 +1,13 @@
+{
+  "agent_name": "Voice Interview Agent",
+  "agent_id": "69941c8e64ccde78b22a74ba",
+  "agent_type": "voice",
+  "accessor": "voice",
+  "has_module_outputs": false,
+  "response_schema": {
+    "message": "string",
+    "current_question_number": "number",
+    "total_questions": "number",
+    "interview_complete": "boolean"
+  }
+}

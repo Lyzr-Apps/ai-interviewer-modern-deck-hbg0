@@ -1,0 +1,15 @@
+{
+  "agent_name": "Text Interview Agent",
+  "agent_id": "69941cae64ccde78b22a74bc",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "message": "string",
+    "current_question_number": "number",
+    "total_questions": "number",
+    "question_category": "string",
+    "is_follow_up": "boolean",
+    "interview_complete": "boolean"
+  }
+}

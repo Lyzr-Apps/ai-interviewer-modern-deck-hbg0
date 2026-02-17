@@ -1,0 +1,92 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Input (Role, JD, Company)",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "question_generator",
+        "type": "Agent",
+        "label": "Question Generator Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69941c8dbf6a1ccb93d2ae15"
+      },
+      {
+        "id": "text_interview",
+        "type": "Agent",
+        "label": "Text Interview Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69941cae64ccde78b22a74bc"
+      },
+      {
+        "id": "voice_interview",
+        "type": "Agent",
+        "label": "Voice Interview Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69941c8e64ccde78b22a74ba"
+      },
+      {
+        "id": "performance_evaluator",
+        "type": "Agent",
+        "label": "Performance Evaluator Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69941caee42942da64fac4f5"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Results Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {"source": "input_node", "target": "question_generator"},
+      {"source": "question_generator", "target": "text_interview"},
+      {"source": "question_generator", "target": "voice_interview"},
+      {"source": "text_interview", "target": "performance_evaluator"},
+      {"source": "voice_interview", "target": "performance_evaluator"},
+      {"source": "performance_evaluator", "target": "output_node"}
+    ]
+  },
+  "agents": {
+    "question_generator": {
+      "agent_id": "69941c8dbf6a1ccb93d2ae15",
+      "name": "Question Generator Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "agent_type": "json"
+    },
+    "text_interview": {
+      "agent_id": "69941cae64ccde78b22a74bc",
+      "name": "Text Interview Agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "agent_type": "json"
+    },
+    "voice_interview": {
+      "agent_id": "69941c8e64ccde78b22a74ba",
+      "name": "Voice Interview Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "agent_type": "voice"
+    },
+    "performance_evaluator": {
+      "agent_id": "69941caee42942da64fac4f5",
+      "name": "Performance Evaluator Agent",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "temperature": 0.3,
+      "top_p": 1,
+      "agent_type": "json"
+    }
+  }
+}

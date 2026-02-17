@@ -1,0 +1,22 @@
+{
+  "agent_name": "Performance Evaluator Agent",
+  "agent_id": "69941caee42942da64fac4f5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "overall_score": "number",
+    "performance_tier": "string",
+    "dimensions": [
+      {
+        "dimension_name": "string",
+        "score": "number",
+        "observations": ["string"],
+        "improvement_tips": ["string"]
+      }
+    ],
+    "key_strengths": ["string"],
+    "priority_improvements": ["string"],
+    "overall_feedback": "string"
+  }
+}

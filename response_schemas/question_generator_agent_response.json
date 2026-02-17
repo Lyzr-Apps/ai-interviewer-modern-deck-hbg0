@@ -1,0 +1,76 @@
+{
+  "agent_name": "Question Generator Agent",
+  "agent_id": "69941c8dbf6a1ccb93d2ae15",
+  "description": "Analyzes the provided job description, role, and company name to generate a structured set of interview questions covering technical, behavioral, and domain-specific areas. Produces core questions plus suggested follow-up probes.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "technical_questions": [
+      {
+        "question_number": "number",
+        "question": "string",
+        "follow_up_probes": [
+          "string"
+        ],
+        "difficulty": "string"
+      }
+    ],
+    "behavioral_questions": [
+      {
+        "question_number": "number",
+        "question": "string",
+        "follow_up_probes": [
+          "string"
+        ],
+        "competency": "string"
+      }
+    ],
+    "domain_specific_questions": [
+      {
+        "question_number": "number",
+        "question": "string",
+        "follow_up_probes": [
+          "string"
+        ],
+        "domain_area": "string"
+      }
+    ],
+    "total_questions": "number",
+    "role_summary": "string"
+  },
+  "example_response": {
+    "technical_questions": [
+      {
+        "question_number": 0,
+        "question": "sample string",
+        "follow_up_probes": [
+          "sample string"
+        ],
+        "difficulty": "sample string"
+      }
+    ],
+    "behavioral_questions": [
+      {
+        "question_number": 0,
+        "question": "sample string",
+        "follow_up_probes": [
+          "sample string"
+        ],
+        "competency": "sample string"
+      }
+    ],
+    "domain_specific_questions": [
+      {
+        "question_number": 0,
+        "question": "sample string",
+        "follow_up_probes": [
+          "sample string"
+        ],
+        "domain_area": "sample string"
+      }
+    ],
+    "total_questions": 0,
+    "role_summary": "sample string"
+  }
+}
